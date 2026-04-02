@@ -1,0 +1,58 @@
+body{ 
+    background: #87CEEB; 
+    display:flex; 
+    justify-content:center; 
+    align-items:center; 
+    height:100vh; 
+} 
+ 
+.sky{ 
+    position:relative; 
+} 
+ 
+.sun{ 
+    width:100px; 
+    height:100px; 
+    background:yellow; 
+    border-radius:50%; 
+    position:absolute; 
+    top:0; 
+    left:50px; 
+    box-shadow:0 0 40px yellow; 
+    animation:rotate 8s linear infinite; 
+} 
+ 
+.cloud{ 
+    width:120px; 
+    height:60px; 
+    background:white; 
+    border-radius:50px; 
+    position:absolute; 
+    top:70px; 
+    left:120px; 
+} 
+ 
+.cloud::before{ 
+    content:''; 
+    width:70px; 
+    height:70px; 
+    background:white; 
+    border-radius:50%; 
+    position:absolute; 
+    top:-30px; 
+    left:10px; 
+} 
+ 
+.cloud::after{ 
+    content:''; 
+width:80px; 
+height:80px; 
+background:white; 
+border-radius:50%; 
+position:absolute; 
+top:-40px; 
+left:50px; 
+} 
+@keyframes rotate 
+from{transform:rotate(0deg);} 
+to{transform:rotate(360deg);}
